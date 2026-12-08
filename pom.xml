@@ -15,7 +15,7 @@
   <artifactId>tienda67-backend</artifactId>
   <version>1.0.0</version>
   <name>tienda67-backend</name>
-  <description>API REST de Tienda67 (DSY1104 - Evaluación Parcial 3)</description>
+  <description>API REST de Tienda67 (DSY1104 - Evaluación Final Transversal)</description>
 
   <properties>
     <java.version>17</java.version>

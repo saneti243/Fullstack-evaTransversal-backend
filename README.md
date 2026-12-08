@@ -1,7 +1,7 @@
 # Tienda67 – Backend (Spring Boot)
 
-API REST de la tienda online **Tienda67** · DSY1104 Desarrollo Fullstack II · Evaluación Parcial 3.
-Se integra con el frontend React: <https://github.com/saneti243/Fullstack-eva2>
+API REST de la tienda online **Tienda67** · DSY1104 Desarrollo Fullstack II · Evaluación Final Transversal.
+Se integra con el frontend React: <https://github.com/saneti243/Fullstack-eva3-front>
 
 ## Tecnologías
 Java 17 · Spring Boot 3.3 · Spring Web · Spring Data JPA · Spring Security · JWT (jjwt) · Bean Validation ·

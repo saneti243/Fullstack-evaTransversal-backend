@@ -12,7 +12,7 @@ import javax.crypto.SecretKey;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
-/** Generación y verificación de access tokens JWT firmados con HMAC-SHA256. */
+/** Generación y verificación de access tokens JWT firmados con HMAC (HS256/HS384/HS512 según el largo de la clave). */
 @Service
 public class JwtService {
 
